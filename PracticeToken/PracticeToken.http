@@ -1,0 +1,6 @@
+@PracticeToken_HostAddress = http://localhost:5062
+
+GET {{PracticeToken_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
